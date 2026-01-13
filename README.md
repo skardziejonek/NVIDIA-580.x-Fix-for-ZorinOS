@@ -28,7 +28,7 @@ Disables problematic power management while maintaining full GPU functionality.
 
 ```bash
 # Download and run
-wget https://[your-url]/nvidia-580-fix-for-zorinos-v1.1.sh
+wget https://github.com/skardziejonek/NVIDIA-580.x-Fix-for-ZorinOS/releases/download/main/nvidia-580-fix-for-zorinos.sh
 chmod +x nvidia-580-fix-for-zorinos-v1.1.sh
 sudo ./nvidia-580-fix-for-zorinos-v1.1.sh
 
